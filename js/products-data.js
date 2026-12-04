@@ -62,7 +62,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'refrigeration-cabinat',
     categoryLabel: 'Refrigeration Cabinet',
     pdfFileName: 'Hot & Cold Banquet Trolley R290.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1-uwZ0PJx94IIx3_l8-MIFqZwnfqLJtTr/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1lAWNPWxPyWV6pGAzc5lXsWj9M72qW2l4/view?usp=drivesdk',
     pdfSizeKB: 1708.7,
     badge: null
   },
@@ -73,7 +73,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
     pdfFileName: 'Scenic-Prima.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1mzfK769iKSNpCm4GePRrSI3duR6NWj8z/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1DKceNr7Z_QRDKk0qtw21x_J9RO_tfBmd/view?usp=drivesdk',
     pdfSizeKB: 997.5,
     badge: null
   },
@@ -84,7 +84,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
     pdfFileName: 'Shannon.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1tUKPXEKcqpp0flWrPXIpPWyA8Yxhfbkq/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1_8IJ1p6776SAzfalznOonYfpokeLTM4a/view?usp=drivesdk',
     pdfSizeKB: 1476.9,
     badge: null
   },
@@ -95,7 +95,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'confectionery',
     categoryLabel: 'Confectionery',
     pdfFileName: 'Skyler.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1JXB1eguAivNwFU_7MvMFjcYYYb8JIO_-/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1gdcoKHdLNWUwkW_yCLS0_67KUAyIl3Fb/view?usp=drivesdk',
     pdfSizeKB: 1230.2,
     badge: 'Hot Selling'
   },
@@ -106,7 +106,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'ice-cream',
     categoryLabel: 'Ice Cream',
     pdfFileName: 'Shea.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1Qyohg_TbgHMW6mrrd0Sq6KCcchn6reYY/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1NmPegyVE9rMMGd5VHTDLijUnQfUUOWj8/view?usp=drivesdk',
     pdfSizeKB: 875.7,
     badge: null
   },
@@ -161,8 +161,8 @@ window.WILLIAMS_PRODUCTS = [
     name: 'Wine Chiller',
     category: 'refrigeration-cabinat',
     categoryLabel: 'Refrigeration Cabinet',
-    pdfFileName: 'Wine Chillers.pdf',
-    pdfPath: 'https://drive.google.com/file/d/13jS2_DhwHlDr89WR91UCdKszLe8khBGU/view?usp=drivesdk',
+    pdfFileName: 'wine chiller.pdf',
+    pdfPath: 'https://drive.google.com/file/d/1FuOqVIInWDt_kulIjhcDEgLn9_DE4Bty/view?usp=drivesdk',
     pdfSizeKB: 562.3,
     badge: null
   },
@@ -274,7 +274,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'ice-cream',
     categoryLabel: 'Ice Cream',
     pdfFileName: 'Stella.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1akrjAC-h1vVVdmk_2POZhQ-9mD1zoUsL/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1a6OSSI67sOvjm0-8j8iljdL8_yeEUUOK/view?usp=drivesdk',
     pdfSizeKB: 893.2,
     badge: 'Hot Selling'
   },
@@ -284,8 +284,8 @@ window.WILLIAMS_PRODUCTS = [
     name: 'Sierra ICD',
     category: 'ice-cream',
     categoryLabel: 'Ice Cream',
-    pdfFileName: 'Sierra ICD.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1bI2c7z5PavWjYlLBc-49I0HsAKyEqEok/view?usp=drivesdk',
+    pdfFileName: 'Sieara ICD.pdf',
+    pdfPath: 'https://drive.google.com/file/d/19DbkFi0nZLiyaoo5MlDHaM4OYUI780lF/view?usp=drivesdk',
     pdfSizeKB: 33094.6,
     badge: null
   },
@@ -295,8 +295,8 @@ window.WILLIAMS_PRODUCTS = [
     name: 'Shiloh',
     category: 'ice-cream',
     categoryLabel: 'Ice Cream',
-    pdfFileName: 'shiloh.pdf',
-    pdfPath: 'https://drive.google.com/file/d/10bYtNnimNhNrXbLbUURmhUHTOCZpeHqd/view?usp=drivesdk',
+    pdfFileName: 'Shiloh.pdf',
+    pdfPath: 'https://drive.google.com/file/d/1MVE2ys1k4-wp9AwLSRD-6ULoM-aFf2A1/view?usp=drivesdk',
     pdfSizeKB: 955.9,
     badge: null
   },
@@ -307,7 +307,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'ice-cream',
     categoryLabel: 'Ice Cream',
     pdfFileName: 'Smart.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1VfKogWqvWrPuBN-Y__H1NtuexNEjlkQN/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1oNs_PHgpvY-0h-RKD1E3iILBFB6RWRCf/view?usp=drivesdk',
     pdfSizeKB: 785.5,
     badge: 'Best Value'
   },
@@ -318,7 +318,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'ice-cream',
     categoryLabel: 'Ice Cream',
     pdfFileName: 'Snowgel.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1rKmcoWOZuoFc8QDFOvB3v675coDvSCZJ/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/10FQwzFCWNnNAhm3zcOwWxTCXfJflbDTY/view?usp=drivesdk',
     pdfSizeKB: 1318.7,
     badge: null
   },
@@ -333,7 +333,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
     pdfFileName: 'Serenity.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1O5Qn35ojH1QQ_UMhwjwqUMlJCNMB3GOt/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1B4bE4ppZDOPBr_SbGz9NZ-8xLkjVQieR/view?usp=drivesdk',
     pdfSizeKB: 1050.0,
     badge: null
   },
@@ -343,8 +343,8 @@ window.WILLIAMS_PRODUCTS = [
     name: 'Silya',
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
-    pdfFileName: 'silya.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1_fkRZoFsXAIN3CnKZgRwkGtBeLM19258/view?usp=drivesdk',
+    pdfFileName: 'Silya.pdf',
+    pdfPath: 'https://drive.google.com/file/d/1mdSKS58XacdhGGENyhu93104qNvm3j65/view?usp=drivesdk',
     pdfSizeKB: 1073.0,
     badge: null
   },
@@ -367,7 +367,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
     pdfFileName: 'Stellina.pdf',
-    pdfPath: 'assets/View Digital Catalogue/Display Cabinets/Stellina.pdf',
+    pdfPath: 'https://drive.google.com/file/d/1T6l21cmPqdM4ZAMMKtB0WKBWOPxFFf76/view?usp=drivesdk',
     pdfSizeKB: 1150.0,
     badge: null,
     hidden: true
@@ -379,7 +379,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
     pdfFileName: 'Stellar.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1Dk2qicHG0E1lOJlPLcB1aNSv9Q9tl2Y-/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1OkxKISGIFLbilcPC7gyYhBSfktMg_hAy/view?usp=drivesdk',
     pdfSizeKB: 997.6,
     badge: null
   },
@@ -390,7 +390,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
     pdfFileName: 'Stellar Tower.pdf',
-    pdfPath: 'https://drive.google.com/file/d/13-IVxYYkZ1_Ck7ZZkZp8EaDgpNNgdH1u/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1aVHupBErdV9AgFmtUft0Cz5vpwJJt1Hw/view?usp=drivesdk',
     pdfSizeKB: 1050.0,
     badge: null
   },
@@ -401,7 +401,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'display-cabinets',
     categoryLabel: 'Display Cabinet',
     pdfFileName: 'Sidney.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1UETnSednCGXTA2vZKJIZgHs6HcJARE_a/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1U3RU53_dNRRPs6eghQ40lhk-GEtWihH_/view?usp=drivesdk',
     pdfSizeKB: 1026.9,
     badge: null
   },
@@ -415,8 +415,8 @@ window.WILLIAMS_PRODUCTS = [
     name: 'Sierra Pastry',
     category: 'confectionery',
     categoryLabel: 'Confectionery',
-    pdfFileName: 'Sierra Pastry.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1pGdkQv5petWijHjDu5RFmlcGR-S8F1YK/view?usp=drivesdk',
+    pdfFileName: 'Sieara Pastry.pdf',
+    pdfPath: 'https://drive.google.com/file/d/1HuRlYVhyy2M8vroAfxsG-F_NYxg2q38g/view?usp=drivesdk',
     pdfSizeKB: 44004.0,
     badge: null
   },
@@ -427,7 +427,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'confectionery',
     categoryLabel: 'Confectionery',
     pdfFileName: 'Steffania.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1eo_nxe4HaqKimTHKlbelJy1oDCaVpopv/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1fTqpSMVRJXAYJRsLiHIZVhrAIWgHcAi9/view?usp=drivesdk',
     pdfSizeKB: 1219.9,
     badge: null
   },
@@ -438,7 +438,7 @@ window.WILLIAMS_PRODUCTS = [
     category: 'confectionery',
     categoryLabel: 'Confectionery',
     pdfFileName: 'Sonnet.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1FS5D06MPUA7vNaDoXPy5xXd5po2LOj4V/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1MmDJPGzBNyizunuCpc2dCn-5_UbT5_50/view?usp=drivesdk',
     pdfSizeKB: 453.9,
     badge: null
   }
@@ -507,45 +507,46 @@ var WILLIAMS_DRIVE_LINKS = {
   'chiller': '1ePHKyqHGOBId5frxY_4BNDp02yWh8y6V',
   'refrigerated-cabinet-regular': '1EpCbSNJVEqOS8m3ACKBWh6OsWl8iPtZn',
   'blast-freezer': '11xfPrWGiPUj4lc-2bI-9MC4dEAHX3Qc8',
-  'hot-cold-holding-cabinet': '1-uwZ0PJx94IIx3_l8-MIFqZwnfqLJtTr',
-  'hot-cold-banquet-trolley-r290': '1-uwZ0PJx94IIx3_l8-MIFqZwnfqLJtTr',
+  'hot-cold-holding-cabinet': '1lAWNPWxPyWV6pGAzc5lXsWj9M72qW2l4',
+  'hot-cold-banquet-trolley-r290': '1lAWNPWxPyWV6pGAzc5lXsWj9M72qW2l4',
   'r290-refrigerated-counter': '1fiyCCTycPCPvAjI6xUlj-IoP8mVU7FK1',
   'refrigerated-counter-regular': '1JJu93GJOJ6m3oSbVIINUNs_IKNYFWRMR',
   'back-bar-cooler': '1wL-hkj62PACfCFF1E4NKAKApwZ1OMjAd',
-  'wine-chiller': '13jS2_DhwHlDr89WR91UCdKszLe8khBGU',
+  'wine-chiller': '1FuOqVIInWDt_kulIjhcDEgLn9_DE4Bty',
   'dual': '1PXl4mTpwX5ECf2I5mVAP-35e73Z-u5Fv',
   'pan-cooler': '1j550dvidyinlslyAV1dsz0Yr5bZG1xeS',
   'prep-stations': '15Vq4-gUDeqx4R2yJYvHrHjmq_Nww8Fl9',
   'thawing-cabinets': '1IGso8FCsa4V9p4vvQFeBgaJ6ICQgQRib',
 
   // Display Cabinet
-  'serenity': '1O5Qn35ojH1QQ_UMhwjwqUMlJCNMB3GOt',
-  'scenic-prima': '1mzfK769iKSNpCm4GePRrSI3duR6NWj8z',
-  'shannon': '1tUKPXEKcqpp0flWrPXIpPWyA8Yxhfbkq',
-  'silya': '1_fkRZoFsXAIN3CnKZgRwkGtBeLM19258',
-  'stellar': '1Dk2qicHG0E1lOJlPLcB1aNSv9Q9tl2Y-',
-  'stellar-tower': '13-IVxYYkZ1_Ck7ZZkZp8EaDgpNNgdH1u',
-  'sidney': '1UETnSednCGXTA2vZKJIZgHs6HcJARE_a',
+  'serenity': '1B4bE4ppZDOPBr_SbGz9NZ-8xLkjVQieR',
+  'scenic-prima': '1DKceNr7Z_QRDKk0qtw21x_J9RO_tfBmd',
+  'shannon': '1_8IJ1p6776SAzfalznOonYfpokeLTM4a',
+  'silya': '1mdSKS58XacdhGGENyhu93104qNvm3j65',
+  'stellar': '1OkxKISGIFLbilcPC7gyYhBSfktMg_hAy',
+  'stellar-tower': '1aVHupBErdV9AgFmtUft0Cz5vpwJJt1Hw',
+  'sidney': '1U3RU53_dNRRPs6eghQ40lhk-GEtWihH_',
+  'stellina': '1T6l21cmPqdM4ZAMMKtB0WKBWOPxFFf76',
 
   // Confectionery
-  'sierra-pastry': '1pGdkQv5petWijHjDu5RFmlcGR-S8F1YK',
-  'skyler': '1JXB1eguAivNwFU_7MvMFjcYYYb8JIO_-',
-  'steffania': '1eo_nxe4HaqKimTHKlbelJy1oDCaVpopv',
-  'sonnet': '1FS5D06MPUA7vNaDoXPy5xXd5po2LOj4V',
+  'sierra-pastry': '1HuRlYVhyy2M8vroAfxsG-F_NYxg2q38g',
+  'skyler': '1gdcoKHdLNWUwkW_yCLS0_67KUAyIl3Fb',
+  'steffania': '1fTqpSMVRJXAYJRsLiHIZVhrAIWgHcAi9',
+  'sonnet': '1MmDJPGzBNyizunuCpc2dCn-5_UbT5_50',
 
   // Ice Cream
-  'shea': '1Qyohg_TbgHMW6mrrd0Sq6KCcchn6reYY',
-  'shiloh': '10bYtNnimNhNrXbLbUURmhUHTOCZpeHqd',
-  'sierra-icd': '1bI2c7z5PavWjYlLBc-49I0HsAKyEqEok',
-  'smart': '1VfKogWqvWrPuBN-Y__H1NtuexNEjlkQN',
-  'snowgel': '1rKmcoWOZuoFc8QDFOvB3v675coDvSCZJ',
-  'stella': '1akrjAC-h1vVVdmk_2POZhQ-9mD1zoUsL'
+  'shea': '1NmPegyVE9rMMGd5VHTDLijUnQfUUOWj8',
+  'shiloh': '1MVE2ys1k4-wp9AwLSRD-6ULoM-aFf2A1',
+  'sierra-icd': '19DbkFi0nZLiyaoo5MlDHaM4OYUI780lF',
+  'smart': '1oNs_PHgpvY-0h-RKD1E3iILBFB6RWRCf',
+  'snowgel': '10FQwzFCWNnNAhm3zcOwWxTCXfJflbDTY',
+  'stella': '1a6OSSI67sOvjm0-8j8iljdL8_yeEUUOK'
 };
 
 if (window.WILLIAMS_PRODUCTS && Array.isArray(window.WILLIAMS_PRODUCTS)) {
   window.WILLIAMS_PRODUCTS.forEach(function (prod) {
     if (!prod.image) {
-      prod.image = 'assets/thumbnails/' + prod.slug + '.jpg?v=14';
+      prod.image = 'assets/thumbnails/' + prod.slug + '.jpg?v=15';
     }
     prod.pageCount = WILLIAMS_PAGE_COUNTS[prod.slug] || 8;
 
