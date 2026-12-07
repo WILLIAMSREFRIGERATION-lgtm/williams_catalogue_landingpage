@@ -25,14 +25,14 @@ window.WILLIAMS_CATEGORIES = [
     slug: 'display-cabinets',
     name: 'Display Cabinet',
     folderName: 'Display Cabinets',
-    productCount: 7
+    productCount: 6
   },
   {
     id: 'refrigeration-cabinat',
     slug: 'refrigeration-cabinat',
     name: 'Refrigeration Cabinet',
     folderName: 'Commercial Refrigerations',
-    productCount: 12
+    productCount: 13
   },
   {
     id: 'drop-in-series',
@@ -61,8 +61,8 @@ window.WILLIAMS_PRODUCTS = [
     name: 'Hot/Cold Holding Cabinet',
     category: 'refrigeration-cabinat',
     categoryLabel: 'Refrigeration Cabinet',
-    pdfFileName: 'Hot & Cold Banquet Trolley R290.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1lAWNPWxPyWV6pGAzc5lXsWj9M72qW2l4/view?usp=drivesdk',
+    pdfFileName: 'Holding Cabinets.pdf',
+    pdfPath: 'https://drive.google.com/file/d/1a1inD2X_8_V3U7WqEJ7dRoLs2IRnrxLd/view?usp=drivesdk',
     pdfSizeKB: 1708.7,
     badge: null
   },
@@ -387,10 +387,10 @@ window.WILLIAMS_PRODUCTS = [
     id: 'disp-sidney',
     slug: 'sidney',
     name: 'Sidney',
-    category: 'display-cabinets',
-    categoryLabel: 'Display Cabinet',
+    category: 'refrigeration-cabinat',
+    categoryLabel: 'Refrigeration Cabinet',
     pdfFileName: 'Sidney.pdf',
-    pdfPath: 'https://drive.google.com/file/d/1U3RU53_dNRRPs6eghQ40lhk-GEtWihH_/view?usp=drivesdk',
+    pdfPath: 'https://drive.google.com/file/d/1DzoBOslSpkpuURwe8yA7J_o4N9hUPPY-/view?usp=drivesdk',
     pdfSizeKB: 1026.9,
     badge: null
   },
@@ -507,8 +507,8 @@ var WILLIAMS_DRIVE_LINKS = {
   'chiller': '1ePHKyqHGOBId5frxY_4BNDp02yWh8y6V',
   'refrigerated-cabinet-regular': '1EpCbSNJVEqOS8m3ACKBWh6OsWl8iPtZn',
   'blast-freezer': '11xfPrWGiPUj4lc-2bI-9MC4dEAHX3Qc8',
-  'hot-cold-holding-cabinet': '1lAWNPWxPyWV6pGAzc5lXsWj9M72qW2l4',
-  'hot-cold-banquet-trolley-r290': '1lAWNPWxPyWV6pGAzc5lXsWj9M72qW2l4',
+  'hot-cold-holding-cabinet': '1a1inD2X_8_V3U7WqEJ7dRoLs2IRnrxLd',
+  'hot-cold-banquet-trolley-r290': '1a1inD2X_8_V3U7WqEJ7dRoLs2IRnrxLd',
   'r290-refrigerated-counter': '1fiyCCTycPCPvAjI6xUlj-IoP8mVU7FK1',
   'refrigerated-counter-regular': '1JJu93GJOJ6m3oSbVIINUNs_IKNYFWRMR',
   'back-bar-cooler': '1wL-hkj62PACfCFF1E4NKAKApwZ1OMjAd',
@@ -525,7 +525,7 @@ var WILLIAMS_DRIVE_LINKS = {
   'silya': '1mdSKS58XacdhGGENyhu93104qNvm3j65',
   'stellar': '1OkxKISGIFLbilcPC7gyYhBSfktMg_hAy',
   'stellar-tower': '1aVHupBErdV9AgFmtUft0Cz5vpwJJt1Hw',
-  'sidney': '1U3RU53_dNRRPs6eghQ40lhk-GEtWihH_',
+  'sidney': '1DzoBOslSpkpuURwe8yA7J_o4N9hUPPY-',
   'stellina': '1T6l21cmPqdM4ZAMMKtB0WKBWOPxFFf76',
 
   // Confectionery
@@ -546,7 +546,7 @@ var WILLIAMS_DRIVE_LINKS = {
 if (window.WILLIAMS_PRODUCTS && Array.isArray(window.WILLIAMS_PRODUCTS)) {
   window.WILLIAMS_PRODUCTS.forEach(function (prod) {
     if (!prod.image) {
-      prod.image = 'assets/thumbnails/' + prod.slug + '.jpg?v=15';
+      prod.image = 'assets/thumbnails/' + prod.slug + '.jpg?v=16';
     }
     prod.pageCount = WILLIAMS_PAGE_COUNTS[prod.slug] || 8;
 
