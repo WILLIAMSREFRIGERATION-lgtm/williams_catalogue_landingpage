@@ -18,7 +18,7 @@ window.WILLIAMS_CATEGORIES = [
     slug: 'ice-cream',
     name: 'Ice Cream',
     folderName: 'Ice Cream Display',
-    productCount: 6
+    productCount: 5
   },
   {
     id: 'display-cabinets',
@@ -46,7 +46,7 @@ window.WILLIAMS_CATEGORIES = [
     slug: 'confectionery',
     name: 'Confectionery',
     folderName: 'Display Cabinets',
-    productCount: 4
+    productCount: 5
   }
 ];
 
@@ -279,17 +279,6 @@ window.WILLIAMS_PRODUCTS = [
     badge: 'Hot Selling'
   },
   {
-    id: 'ice-sierra-icd',
-    slug: 'sierra-icd',
-    name: 'Sierra ICD',
-    category: 'ice-cream',
-    categoryLabel: 'Ice Cream',
-    pdfFileName: 'Sieara ICD.pdf',
-    pdfPath: 'https://drive.google.com/file/d/19DbkFi0nZLiyaoo5MlDHaM4OYUI780lF/view?usp=drivesdk',
-    pdfSizeKB: 33094.6,
-    badge: null
-  },
-  {
     id: 'ice-shiloh',
     slug: 'shiloh',
     name: 'Shiloh',
@@ -409,6 +398,17 @@ window.WILLIAMS_PRODUCTS = [
   /* =========================================================================
      CATEGORY 3: CONFECTIONERY (Chocolate & Pastries)
      ========================================================================= */
+  {
+    id: 'ice-sierra-icd',
+    slug: 'sierra-icd',
+    name: 'Sierra ICD',
+    category: 'confectionery',
+    categoryLabel: 'Confectionery',
+    pdfFileName: 'Sieara ICD.pdf',
+    pdfPath: 'https://drive.google.com/file/d/19DbkFi0nZLiyaoo5MlDHaM4OYUI780lF/view?usp=drivesdk',
+    pdfSizeKB: 33094.6,
+    badge: null
+  },
   {
     id: 'conf-sierra-pastry',
     slug: 'sierra-pastry',
