@@ -405,8 +405,8 @@ window.WILLIAMS_PRODUCTS = [
     category: 'confectionery',
     categoryLabel: 'Confectionery',
     pdfFileName: 'Sieara ICD.pdf',
-    pdfPath: 'https://drive.google.com/file/d/19DbkFi0nZLiyaoo5MlDHaM4OYUI780lF/view?usp=drivesdk',
-    pdfSizeKB: 33094.6,
+    pdfPath: 'https://drive.google.com/file/d/14r4StJeGG-ZLXYCGmaL87tYdiZwdqbfA/view?usp=drive_link',
+    pdfSizeKB: 605.2,
     badge: null
   },
   {
@@ -537,7 +537,7 @@ var WILLIAMS_DRIVE_LINKS = {
   // Ice Cream
   'shea': '1NmPegyVE9rMMGd5VHTDLijUnQfUUOWj8',
   'shiloh': '1MVE2ys1k4-wp9AwLSRD-6ULoM-aFf2A1',
-  'sierra-icd': '19DbkFi0nZLiyaoo5MlDHaM4OYUI780lF',
+  'sierra-icd': '14r4StJeGG-ZLXYCGmaL87tYdiZwdqbfA',
   'smart': '1oNs_PHgpvY-0h-RKD1E3iILBFB6RWRCf',
   'snowgel': '10FQwzFCWNnNAhm3zcOwWxTCXfJflbDTY',
   'stella': '1a6OSSI67sOvjm0-8j8iljdL8_yeEUUOK'
