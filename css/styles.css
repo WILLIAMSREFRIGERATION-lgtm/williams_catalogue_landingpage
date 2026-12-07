@@ -1058,9 +1058,32 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 .legacy-media-wrap {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.legacy-logo-above {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+  padding: 12px 22px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(83, 120, 179, 0.16);
+  box-shadow: var(--shadow-sm);
+}
+
+.legacy-badge-logo-img {
+  width: 220px;
+  height: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .legacy-img-frame {
+  width: 100%;
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-md);
@@ -1120,17 +1143,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 @media (max-width: 640px) {
+  .legacy-logo-above {
+    padding: 10px 16px;
+    border-radius: var(--radius-sm);
+  }
+  .legacy-badge-logo-img {
+    width: 170px;
+  }
   .legacy-badge-float {
     bottom: 12px;
     right: 12px;
     padding: 8px 14px;
     border-radius: var(--radius-sm);
-  }
-  .legacy-badge-float.legacy-badge-logo-card {
-    padding: 7px 10px;
-  }
-  .legacy-badge-logo-img {
-    width: 130px;
   }
   .legacy-badge-year {
     font-size: 1.35rem;
@@ -1141,16 +1165,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 @media (max-width: 380px) {
-  .legacy-badge-float {
-    position: static;
-    margin-top: 12px;
-    width: 100%;
-    align-items: center;
-    text-align: center;
-  }
   .legacy-badge-logo-img {
     width: 150px;
-    margin: 0 auto;
   }
 }
 
