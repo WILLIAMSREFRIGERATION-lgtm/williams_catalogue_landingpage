@@ -25,14 +25,14 @@ window.WILLIAMS_CATEGORIES = [
     slug: 'display-cabinets',
     name: 'Display Cabinet',
     folderName: 'Display Cabinets',
-    productCount: 6
+    productCount: 7
   },
   {
     id: 'refrigeration-cabinat',
     slug: 'refrigeration-cabinat',
     name: 'Refrigeration Cabinet',
     folderName: 'Commercial Refrigerations',
-    productCount: 13
+    productCount: 12
   },
   {
     id: 'drop-in-series',
@@ -387,8 +387,8 @@ window.WILLIAMS_PRODUCTS = [
     id: 'disp-sidney',
     slug: 'sidney',
     name: 'Sidney',
-    category: 'refrigeration-cabinat',
-    categoryLabel: 'Refrigeration Cabinet',
+    category: 'display-cabinets',
+    categoryLabel: 'Display Cabinet',
     pdfFileName: 'Sidney.pdf',
     pdfPath: 'https://drive.google.com/file/d/1DzoBOslSpkpuURwe8yA7J_o4N9hUPPY-/view?usp=drivesdk',
     pdfSizeKB: 1026.9,
